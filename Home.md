@@ -1,8 +1,14 @@
-This Wiki contains additional information on the commands that are built into root-crawler.py.
+# 🐧 Root Crawler | Wiki
 
-```bash
-python3 ./root-crawler.py --help
-```
+Welcome to the Root Crawler Wiki! Here you'll find detailed documentation on all available commands in `root-crawler.py`, as well as comprehensive walkthroughs for each challenge level.
+
+---
+
+## 🛠️ Command Reference
+
+Below is a quick reference for all commands available in `root-crawler.py`.  
+
+For in-depth usage instructions, examples, and troubleshooting tips, see the individual command pages in the sidebar.
 
 | Command | Description |
 | --- | --- |
@@ -18,3 +24,15 @@ python3 ./root-crawler.py --help
 | `--stop` | Stop all active containers related to root-crawler. |
 | `--purge` | Stop and remove all containers related to root-crawler. |
 | `--update` | Pull the latest root-crawler base images from Docker Hub. |
+
+## 🎯 Level Walkthroughs
+Looking for more guidance on a specific level or want to review the solution to a challenge?
+
+The sidebar contains links to detailed, step-by-step guides for every level in Root Crawler.
+
+🚧 **Walkthroughs for each level are a work in progress and will be published soon.**  
+Check back regularly for detailed, step-by-step guides for every level in Root Crawler!
+
+> **Navigation Tip:**  
+> Use the sidebar to jump to any command’s documentation or walkthrough for a specific level at any time.
+

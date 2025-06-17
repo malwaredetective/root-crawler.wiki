@@ -1,5 +1,3 @@
-## Root Crawler 🐧
-
 This Wiki contains additional information on the commands that are built into root-crawler.py.
 
 ```bash

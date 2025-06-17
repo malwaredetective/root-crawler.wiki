@@ -35,4 +35,3 @@ Check back regularly for detailed, step-by-step guides for every level in Root C
 
 > **Navigation Tip:**  
 > Use the sidebar to jump to any command’s documentation or walkthrough for a specific level at any time.
-

@@ -1,0 +1,13 @@
+### **Command Reference Guide**
+- [random](random)
+- [difficulty](difficulty)
+- [flag](flag)
+- [hint](hint)
+- [level](level)
+- [port](port)
+- [progress](progress)
+- [reset](reset)
+- [status](status)
+- [stop](stop)
+- [purge](purge)
+- [update](update)

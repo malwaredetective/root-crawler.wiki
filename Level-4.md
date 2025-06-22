@@ -1,5 +1,5 @@
 * **Difficulty**: Easy
-* **Categories**: eak File Permissions
+* **Categories**: Weak File Permissions
 * **Description**: An exploit chain featuring lateral movement to another user who can write to /etc/passwd.
 * **Author**: malwaredetective
 

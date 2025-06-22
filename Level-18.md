@@ -72,7 +72,7 @@ The exploit was a success, netting us a root shell.
 uid=0(root) gid=0(root) groups=0(root),1000(hacker)
 ```
 
-The exploit created a copy of /bin/bash at /tmp/rootshell and configured it as an SUID binary. 
+The exploit created a copy of `/bin/bash` at `/tmp/rootshell` and configured it as an SUID binary. 
 
 ```bash
 $ ls -la /tmp/rootshell

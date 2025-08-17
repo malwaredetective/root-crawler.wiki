@@ -42,7 +42,7 @@ shadowbyte:$y$j9T$3dTcKC3V4TrGBHP7GalV50$7.pZJvtzdll2GwzQjpVcBz8YlxPqDbvgruEviRo
 
 This reveals the password hash for both the root user and another user on the host. The hashes are in a **yescrypt** format. This is the default password hashing algorithm used in modern Linux distributions and is harder to crack than older algorithms. 
 
-As far as I know `hashcat`, a well known password cracking tool that you may be familiar with, does not support this algorithm and we need to use JohnTheRipper. This post from Chris Elgee(https://x.com/chriselgee)https://x.com/chriselgee/status/1846229648448926047?lang=en give us the proper command: `john shadow.hash --format=crypt`.
+As far as I know `hashcat`, a well known password cracking tool that you may be familiar with, does not support this algorithm and we need to use JohnTheRipper. This post from Chris Elgee https://x.com/chriselgee)https://x.com/chriselgee/status/1846229648448926047?lang=en give us the proper command: `john shadow.hash --format=crypt`.
 
 You will need to extract the hashes and move them to another host to perform the password cracked. I copied them over to a text file within a Virtual Machine I had running Kali Linux. 
 

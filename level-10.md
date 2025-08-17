@@ -67,7 +67,7 @@ hacker@root-crawler-level-10:~$ /usr/local/bin/supercat /root/root.txt
 Hmm ... Isn't there normally a flag here?
 ```
 
-Although we didn't find the flag, we did confirm that we had read access into the root users directory. We can start searching for other sensitive files, such as private SSH keys and eventually identify the root users private SSH key.
+Although we didn't find the flag, we did confirm that we had read access into the root users directory. We can start searching for other sensitive files, such as SSH keys and eventually identify the root users private SSH key.
 
 ```
 hacker@root-crawler-level-10:~$ /usr/local/bin/supercat /root/.ssh/id_rsa

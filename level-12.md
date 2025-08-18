@@ -66,7 +66,7 @@ SHELL=/bin/sh
 
 Although we don't have permission to modify the contents of the script, the cron job does contain a misconfiguration that can be exploited: `* * * * * root PYTHONPATH=/home/hacker python3 /home/hacker/cybersecurityfacts.py`. The script is setting the `PYTHONPATH` variable to our users home directory. Because of this, we can attempt to hijack a Python library that's imported by the script. 
 
-To perform this attack, I created a Python script named `random.py` with a simple payload that will attempt to create a bash SUID binary. 
+To perform this attack, I created a Python script: `/home/hacker/random.py` with a simple payload that will attempt to create a bash SUID binary. 
 
 ```python
 #!/usr/bin/env python3
@@ -113,14 +113,14 @@ done
 2025/08/18 00:47:01 CMD: UID=0     PID=122    | chmod +s /tmp/rootbash
 ```
 
-We confirmed that we were able to successfully hijack the script and execute our payload.
+As expected, we were able to successfully hijack the script and execute our payload.
 
 ```
-hacker@root-crawler-level-12:/tmp$ ls
-rootbash
+hacker@root-crawler-level-12:/tmp$ ls -l rootbash
+-rwsr-sr-x 1 root root 1446024 Aug 18 00:54 rootbash
 ```
 
-Using our newly created SUID bash binary, we can escalate our privileges to root.
+As outlined within https://gtfobins.github.io/gtfobins/bash/#suid, we can escalate our privileges to root by executing our SUID bash binary and appending the `-p` flag.
 
 ```
 hacker@root-crawler-level-12:/tmp$ ./rootbash -p

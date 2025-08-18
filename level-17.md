@@ -102,7 +102,7 @@ require_once ABSPATH . 'wp-settings.php';
 
 Reviewing `/var/www/html/wp-config.php`, we identify the credentials used by WordPress to interact with it's local database: `$uper$ecureP@55w0rd!123`. 
 
-> Since the password contained special characters, the `\` character was used to escape them but it's not actually part of the password. 
+> Since the password contained special characters, the `\` character was used within the configuration file to escape them but it's not actually part of the password. 
 
 After identifying a new set of credentials, our next course of action should be to use them against other users within the environment to see if password re-use is in play. Using this technique, we discover that we can authenticate to the root user with the credentials `root:$uper$ecureP@55w0rd!123`. 
 
